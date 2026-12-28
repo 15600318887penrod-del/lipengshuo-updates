@@ -1,0 +1,8 @@
+{
+  "version": "0.2.4",
+  "notes": "立鹏说 Windows：自动更新备用下载地址支持 jsDelivr（安装包改 .bin 规避扩展名限制并按版本标签缓存），连不上 GitHub 时也能更新",
+  "published_at": "2026-12-28 12:20",
+  "url": "https://github.com/15600318887penrod-del/lipengshuo-updates/releases/download/v0.2.4/lipengshuo-setup.exe",
+  "sha256": "27519e53058f68ee0cc0b22a3a29969754275662f9e49d93abc9414c717d6e10",
+  "size": 5461578
+}
