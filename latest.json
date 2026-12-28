@@ -1,0 +1,8 @@
+{
+  "version": "0.2.6",
+  "notes": "立鹏说 Windows：帮我说默认开启屏幕上下文（老配置自动迁移），修复提示词误写未启用屏幕读取，解决其他电脑帮我说看不到聊天内容、答非所问的问题",
+  "published_at": "2026-12-28 16:21",
+  "url": "https://github.com/15600318887penrod-del/lipengshuo-updates/releases/download/v0.2.6/lipengshuo-setup.exe",
+  "sha256": "2d77c070b421f524b41bc2e7cc87740459188dafd1aa33fe66bfed297d686b1b",
+  "size": 5457992
+}
