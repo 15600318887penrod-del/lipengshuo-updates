@@ -1,0 +1,8 @@
+{
+  "version": "0.2.5",
+  "notes": "立鹏说 Windows：修复新增自定义模型服务商点「完成」不保存的问题——完成时自动保存已选模型，每个自定义服务商单独显示卡片并可重新打开编辑",
+  "published_at": "2026-12-28 16:06",
+  "url": "https://github.com/15600318887penrod-del/lipengshuo-updates/releases/download/v0.2.5/lipengshuo-setup.exe",
+  "sha256": "54e8c6b861879340b33ec63ad3130a264b1c30c2acd021bbb38a5056684201c7",
+  "size": 5464391
+}
