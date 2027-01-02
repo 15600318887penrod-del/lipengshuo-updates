@@ -1,0 +1,8 @@
+{
+  "version": "0.2.7",
+  "notes": "立鹏说 Windows：启动时检测原版闪电说是否在后台抢占快捷键并弹窗提示退出原版/关闭其开机自启，解决另一台电脑长按快捷键弹出“识别优化中”胶囊的问题",
+  "published_at": "2027-01-02 10:49",
+  "url": "https://github.com/15600318887penrod-del/lipengshuo-updates/releases/download/v0.2.7/lipengshuo-setup.exe",
+  "sha256": "1d07722cec834cf3de66c79c675c6e03f4da4b65c5a84fcce233f7f42ea4e94d",
+  "size": 5466426
+}
